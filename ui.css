@@ -1,0 +1,100 @@
+/* Floating panel styles */
+#fbmc-panel {
+  position: fixed;
+  top: 80px;
+  right: 16px;
+  width: 280px;
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  z-index: 2147483647;
+}
+
+#fbmc-panel header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef1f4;
+  font-weight: 600;
+}
+
+#fbmc-panel .fbmc-body {
+  padding: 10px 12px 12px;
+}
+
+#fbmc-panel .fbmc-row {
+  margin-bottom: 10px;
+}
+
+#fbmc-panel button {
+  width: 100%;
+  border: none;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  background: #1b74e4;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#fbmc-panel button.secondary {
+  background: #e9eef5;
+  color: #1c1e21;
+}
+
+#fbmc-panel button.danger {
+  background: #d93025;
+}
+
+#fbmc-panel button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#fbmc-panel label {
+  font-size: 12px;
+  color: #5a5f66;
+}
+
+#fbmc-panel input[type="number"],
+#fbmc-panel select,
+#fbmc-panel input[type="text"] {
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px 8px;
+  border: 1px solid #dfe3e8;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+#fbmc-panel .fbmc-log {
+  height: 120px;
+  overflow: auto;
+  padding: 6px 8px;
+  border: 1px solid #eef1f4;
+  border-radius: 6px;
+  background: #f7f8fa;
+  font-size: 12px;
+  color: #333;
+  white-space: pre-line;
+}
+
+#fbmc-panel .fbmc-collapse {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#fbmc-panel.fbmc-collapsed .fbmc-body {
+  display: none;
+}
+
+.fbmc-highlight {
+  outline: 2px solid #ff9800 !important;
+  outline-offset: 2px !important;
+}
